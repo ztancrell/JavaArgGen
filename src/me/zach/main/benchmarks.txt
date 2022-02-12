@@ -1,0 +1,12 @@
+ Minecraft 1.16.1 WITHOUT OPTIFINE:
+-d64 -client -Xmx1442M -Xmn128M -XX:+AggressiveOpts -XX:+UseG1GC -XX:+DisableExplicitGC -XX:MaxGCPauseMillis=500 -XX:SoftRefLRUPolicyMSPerMB=10000 -XX:ParallelGCThreads=3 
+90-100 fps
+Mem: 30-39%
+lags and stutters
+
+
+Minecraft 1.16.1 WITH OPTIFINE:
+-d64 -client -Xmx1442M -Xmn128M -XX:+AggressiveOpts -XX:+UseG1GC -XX:+DisableExplicitGC -XX:MaxGCPauseMillis=500 -XX:SoftRefLRUPolicyMSPerMB=10000 -XX:ParallelGCThreads=3 
+100-135 fps
+Mem: 38-46%
+doesnt stutter nearly as much 
