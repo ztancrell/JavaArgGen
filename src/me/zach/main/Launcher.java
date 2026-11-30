@@ -22,7 +22,7 @@ public class Launcher {
                 final JavaArgGen frame = new JavaArgGen();
                 frame.setVisible(true);
             } catch (final Exception e) {
-                Logger.error("Exception Caught", e.getMessage() + " ( because Zach is a fucking troglodyte )");
+                Logger.error("Exception Caught", e.getMessage());
                 System.exit(0);
             }
         });
