@@ -1,7 +1,6 @@
 # JavaArgGen
 
-> [!NOTE]
-> **By hand, AI-improved** <sup>[About my tags](https://github.com/ztancrell)</sup>
+[![By hand, AI-improved](https://raw.githubusercontent.com/ztancrell/ztancrell/main/imgs/by-hand-ai-improved.svg)](https://github.com/ztancrell)
 
 A small Java Swing app that generates Java launch arguments for Minecraft,
 based on your computer's CPU threads, architecture and the Java heap limit.
